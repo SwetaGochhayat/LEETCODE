@@ -14,6 +14,7 @@
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/SwetaGochhayat/LEETCODE/tree/master/0009-palindrome-number) |
+| [0029-divide-two-integers](https://github.com/SwetaGochhayat/LEETCODE/tree/master/0029-divide-two-integers) |
 ## Two Pointers
 |  |
 | ------- |
@@ -26,4 +27,8 @@
 |  |
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/SwetaGochhayat/LEETCODE/tree/master/0021-merge-two-sorted-lists) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0029-divide-two-integers](https://github.com/SwetaGochhayat/LEETCODE/tree/master/0029-divide-two-integers) |
 <!---LeetCode Topics End-->
