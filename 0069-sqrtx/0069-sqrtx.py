@@ -8,7 +8,7 @@ class Solution(object):
         ub=x
         sqrt=0
         while lb<=ub:
-            mid=(lb+ub)//2
+            mid=(lb+ub)//2 #parentheses is important
             if mid*mid==x:
                 return mid
             elif mid*mid<x:
