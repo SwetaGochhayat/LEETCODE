@@ -20,6 +20,7 @@
 | [0009-palindrome-number](https://github.com/SwetaGochhayat/LEETCODE/tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/SwetaGochhayat/LEETCODE/tree/master/0013-roman-to-integer) |
 | [0029-divide-two-integers](https://github.com/SwetaGochhayat/LEETCODE/tree/master/0029-divide-two-integers) |
+| [0069-sqrtx](https://github.com/SwetaGochhayat/LEETCODE/tree/master/0069-sqrtx) |
 ## Two Pointers
 |  |
 | ------- |
@@ -65,4 +66,9 @@
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/SwetaGochhayat/LEETCODE/tree/master/0035-search-insert-position) |
+| [0069-sqrtx](https://github.com/SwetaGochhayat/LEETCODE/tree/master/0069-sqrtx) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/SwetaGochhayat/LEETCODE/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
