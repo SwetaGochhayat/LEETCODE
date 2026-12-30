@@ -13,12 +13,14 @@
 | [0066-plus-one](https://github.com/SwetaGochhayat/LEETCODE/tree/master/0066-plus-one) |
 | [0074-search-a-2d-matrix](https://github.com/SwetaGochhayat/LEETCODE/tree/master/0074-search-a-2d-matrix) |
 | [0136-single-number](https://github.com/SwetaGochhayat/LEETCODE/tree/master/0136-single-number) |
+| [0217-contains-duplicate](https://github.com/SwetaGochhayat/LEETCODE/tree/master/0217-contains-duplicate) |
 ## Hash Table
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/SwetaGochhayat/LEETCODE/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/SwetaGochhayat/LEETCODE/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0013-roman-to-integer](https://github.com/SwetaGochhayat/LEETCODE/tree/master/0013-roman-to-integer) |
+| [0217-contains-duplicate](https://github.com/SwetaGochhayat/LEETCODE/tree/master/0217-contains-duplicate) |
 ## Math
 |  |
 | ------- |
@@ -118,4 +120,8 @@
 |  |
 | ------- |
 | [0074-search-a-2d-matrix](https://github.com/SwetaGochhayat/LEETCODE/tree/master/0074-search-a-2d-matrix) |
+## Sorting
+|  |
+| ------- |
+| [0217-contains-duplicate](https://github.com/SwetaGochhayat/LEETCODE/tree/master/0217-contains-duplicate) |
 <!---LeetCode Topics End-->
